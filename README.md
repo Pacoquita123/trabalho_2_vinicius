@@ -363,3 +363,4 @@ done
 
 No final, todos os resultados ficam no arquivo `todos-resultados.txt`.
 # trabalho_2_vinicius
+# trabalho_2_vinicius
